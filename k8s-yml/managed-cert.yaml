@@ -1,0 +1,8 @@
+apiVersion: networking.gke.io/v1
+kind: ManagedCertificate
+metadata:
+  name: techwithdiwana-cert
+  namespace: techwithdiwana
+spec:
+  domains:
+    - app.techwithdiwana.com
